@@ -20,7 +20,7 @@ prince@github:~$ whoami
 Software developer: backend services, full-stack apps, and LLM-powered tools.
 
 prince@github:~$ ls ~/projects --featured
-sortie/   flexipal/   aws-cdk-full-stack/   insightgram/   chessoff/
+sortie/   flexipal/   unhook/   aws-cdk-full-stack/   insightgram/   chessoff/
 ```
 
 ## 🔮 Featured projects
@@ -29,6 +29,7 @@ sortie/   flexipal/   aws-cdk-full-stack/   insightgram/   chessoff/
 |:-:|---|---|---|
 | 🛩️ | [**Sortie**](https://github.com/princekr0722/sortie) | Finds jobs that fit you on Indian job portals, scores them against your resume and applies, answering screening questions from your own profile. Comes with a local dashboard. | Python · Playwright · LiteLLM · SQLite |
 | 🧭 | [**FlexiPal**](https://github.com/princekr0722/FlexiPal) | AI sourcing: turns free-text hiring requirements into filters and a fit rubric, then scores and ranks candidates with explanations. | TypeScript · LLMs |
+| 📵 | [**Unhook**](https://github.com/princekr0722/unhook) | Android app that blocks YouTube Shorts, Instagram Reels and Facebook Reels while the rest of each app keeps working. | Kotlin · Android |
 | ☁️ | [**AWS CDK full-stack app**](https://github.com/princekr0722/aws_cdk_full_stack_application) | A full-stack web app with its infrastructure defined in AWS CDK. | TypeScript · AWS CDK |
 | 🌐 | [**Insightgram**](https://github.com/princekr0722/Insightgram_Main_Backend_Service) | A social network built as microservices: API gateway, service registry, messaging and web UI. | Java · Spring Boot · JavaScript |
 | ♟️ | [**ChessOff**](https://github.com/princekr0722/ChessOff) | Multiplayer chess game. | Java |
@@ -36,7 +37,7 @@ sortie/   flexipal/   aws-cdk-full-stack/   insightgram/   chessoff/
 ## ⚡ Tech I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,ts,js,react,nodejs,aws,docker,mysql,git,linux&theme=dark&perline=12" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,python,kotlin,androidstudio,ts,js,react,nodejs,aws,docker,mysql,git,linux&theme=dark&perline=14" alt="Tech stack" />
 </p>
 
 ## 🐍 Contribution snake
