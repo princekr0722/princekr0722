@@ -20,7 +20,7 @@ prince@github:~$ whoami
 Software developer: backend services, full-stack apps, and LLM-powered tools.
 
 prince@github:~$ ls ~/projects --featured
-sortie/   unhook/🔒   flexipal/   aws-cdk-full-stack/   insightgram/   chessoff/
+sortie/   offhook/🔒   flexipal/   aws-cdk-full-stack/   insightgram/   chessoff/
 ```
 
 ## 🔮 Featured projects
@@ -28,7 +28,7 @@ sortie/   unhook/🔒   flexipal/   aws-cdk-full-stack/   insightgram/   chessof
 | | Project | What it does | Stack |
 |:-:|---|---|---|
 | 🛩️ | [**Sortie**](https://github.com/princekr0722/sortie) | Finds jobs that fit you on Indian job portals, scores them against your resume and applies, answering screening questions from your own profile. Comes with a local dashboard. | Python · Playwright · LiteLLM · SQLite |
-| 📵 | **Unhook** <br/><img src="https://img.shields.io/badge/source-private-302b63?style=flat-square&logo=lock&logoColor=7DF9FF" alt="Private source" /> | Android app that blocks YouTube Shorts, Instagram Reels and Facebook Reels while the rest of each app keeps working. | Kotlin · Android |
+| 📵 | **OffHook** <br/><img src="https://img.shields.io/badge/source-private-302b63?style=flat-square&logo=lock&logoColor=7DF9FF" alt="Private source" /> | Android app that blocks YouTube Shorts, Instagram Reels and Facebook Reels while the rest of each app keeps working. | Kotlin · Android |
 | 🧭 | [**FlexiPal**](https://github.com/princekr0722/FlexiPal) | AI sourcing: turns free-text hiring requirements into filters and a fit rubric, then scores and ranks candidates with explanations. | TypeScript · LLMs |
 | ☁️ | [**AWS CDK full-stack app**](https://github.com/princekr0722/aws_cdk_full_stack_application) | A full-stack web app with its infrastructure defined in AWS CDK. | TypeScript · AWS CDK |
 | 🌐 | [**Insightgram**](https://github.com/princekr0722/Insightgram_Main_Backend_Service) | A social network built as microservices: API gateway, service registry, messaging and web UI. | Java · Spring Boot · JavaScript |
